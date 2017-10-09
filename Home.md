@@ -1,0 +1,11 @@
+Welcome to the Smart-Mirror wiki!
+[images/IMG_1.JPG]
+[images/IMG_2.JPG]
+[images/IMG_3.JPG]
+[images/IMG_4.JPG]
+[images/IMG_5.JPG]
+[images/IMG_6.JPG]
+[images/IMG_7.JPG]
+[images/IMG_8.JPG]
+[images/IMG_9.JPG]
+[images/IMG_10.JPG]
